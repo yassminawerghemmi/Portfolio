@@ -146,6 +146,20 @@ nav{background:rgba(253,251,255,.88)}
 .contact li{align-items:center}
 .chips.lang{gap:10px}
 :root{--text:#1e1a2b;--muted:#47405a}
+/* Projet : Autonomous DevOps AI Platform */
+.thumb{margin:-26px -26px 20px;padding:16px;background:linear-gradient(135deg,var(--tint),var(--surface));border-bottom:1px solid var(--line)}
+.thumb svg{display:block;width:100%;height:auto}
+.thumb .ln{stroke:var(--accent);stroke-width:1.4;opacity:.45}
+.thumb .nd{fill:var(--surface);stroke:var(--accent);stroke-width:1.4}
+.thumb .sv{fill:var(--accent)}
+.thumb text{font:600 9px Inter,system-ui,sans-serif;fill:var(--text);text-anchor:middle}
+.thumb .sv+text{fill:#fff}
+.feat{margin:0 0 18px;padding-left:18px;color:var(--muted);font-size:.9rem}
+.feat li{margin-bottom:4px}
+/* Cartes de même taille */
+.card{display:flex;flex-direction:column}
+.card>p:not(.sub){flex:1;font-size:.95rem}
+.card .gh{align-self:flex-start;margin-top:16px}
 </style>
 </head>
 <body>
@@ -164,7 +178,7 @@ nav{background:rgba(253,251,255,.88)}
   </ul>
   <div class="cvs">
     <a class="cvbtn" href="assets/CV_Yassmina_EN.pdf" download data-cv="en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>CV EN</a>
-    <a class="cvbtn" href="assets/CV_Yassmina_FR.pdf" download data-cv="fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>CV FR</a>
+    <a class="cvbtn" href="assets/CV_Yassmina__Werghemmi.pdf" download data-cv="fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>CV FR</a>
   </div>
   <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
 </div></nav>
@@ -191,30 +205,45 @@ nav{background:rgba(253,251,255,.88)}
 
 <section id="experience" class="reveal">
   <div class="head"><small>02</small><h2>Expérience</h2></div>
-  <div><div class="item"><div class="dt">07/2026 – 08/2026</div><div><h3>Heedify-Paris</h3><div class="r">Stage de fin d’année (PFA) · Ingénieure IA</div><p>Conception d’un backoffice de gestion des clients et des appels. Un agent IA analyse les logs, identifie les sources d’erreurs, propose des solutions aux administrateurs et applique les corrections après leur autorisation.</p><p class="tech">Azure OpenAI · Azure Functions · Azure AI Foundry · Azure AI Services · Node.js · React</p></div></div><div class="item"><div class="dt">02/2024 – 05/2024</div><div><h3>Heedify-Paris</h3><div class="r">Stage PFE Licence · Développeuse IA</div><p>Conception d’un réceptionniste vocal IA qui répond aux appels 24h/24 et 7j/7 pour les centres d’appels, intégré à Microsoft Teams sur le cloud Azure. Solution certifiée par Microsoft.</p><p class="tech">Azure OpenAI · Azure Communication Services · Azure Functions · Node.js · React</p></div></div><div class="item"><div class="dt">06/2023 – 08/2023</div><div><h3>Heedify-Paris</h3><div class="r">Stage technicien · Développeuse full-stack</div><p>Création d’un portail web permettant aux administrateurs de suivre et de gérer les clients.</p><p class="tech">Azure Functions · Node.js · React</p></div></div><div class="item"><div class="dt">08/2022</div><div><h3>DREHAT</h3><div class="r">Stage ouvrier</div><p>Étude du système informatique Elissa : faiblesses identifiées et solutions d’amélioration proposées.</p></div></div></div>
+  <div><div class="item"><div class="dt">07/2026 – 08/2026</div><div><h3>Heedify-Paris</h3><div class="r">Stage de fin d’année (PFA) · Ingénieure IA</div><p>Conception d’un backoffice de gestion des clients et des appels. Un agent IA analyse les logs, identifie les sources d’erreurs, propose des solutions aux administrateurs et applique les corrections après leur autorisation.</p><p class="tech">Azure OpenAI · Azure Functions · Azure AI Foundry · Azure AI Services · Node.js · React</p></div></div><div class="item"><div class="dt">02/2024 – 05/2024</div><div><h3>Heedify-Paris</h3><div class="r">Stage PFE Licence ·  Ingénieure IA</div><p>Conception d’un réceptionniste vocal IA qui répond aux appels 24h/24 et 7j/7 pour les centres d’appels, intégré à Microsoft Teams sur le cloud Azure. Solution certifiée par Microsoft.</p><p class="tech">Azure OpenAI · Azure Communication Services · Azure Functions · Node.js · React</p></div></div><div class="item"><div class="dt">06/2023 – 08/2023</div><div><h3>Heedify-Paris</h3><div class="r">Stage technicien · Développeuse full-stack</div><p>Création d’un portail web permettant aux administrateurs de suivre et de gérer les clients.</p><p class="tech">Azure Functions · Node.js · React</p></div></div><div class="item"><div class="dt">08/2022</div><div><h3>DREHAT</h3><div class="r">Stage ouvrier</div><p>Étude du système informatique Elissa : faiblesses identifiées et solutions d’amélioration proposées.</p></div></div></div>
 </section>
 
 <section id="projets" class="reveal">
   <div class="head"><small>03</small><h2>Projets</h2></div>
   <div class="grid">
     <article class="card"><div class="n">PROJET 01</div><h3>Intelligent-DevOps-Incident-Management</h3><p class="sub">Analyse d’incidents DevOps par IA</p>
-      <p>Application qui analyse les logs système, détecte les incidents DevOps, identifie leurs causes probables et suggère des solutions grâce à RAG et LangGraph.</p>
+      <p>Analyse les logs système, détecte les incidents DevOps et suggère des solutions grâce à RAG et LangGraph.</p>
       <div class="chips"><span class="chip ai">IA agentique</span><span class="chip">Python</span><span class="chip">RAG</span><span class="chip">LangGraph</span></div><a class="gh" href="https://github.com/yassminawerghemmi/Intelligent-DevOps-Incident-Management" target="_blank" rel="noopener">Voir sur GitHub</a></article>
     <article class="card"><div class="n">PROJET 02</div><h3>SmartGrow-AI</h3><p class="sub">Gestion intelligente de serre</p>
       <p>Application de gestion de serre fondée sur une architecture multi-agents.</p>
       <div class="chips"><span class="chip ai">IA agentique</span><span class="chip">Multi-agents</span><span class="chip">Dart</span></div><a class="gh" href="https://github.com/yassminawerghemmi/SmartGrow-AI" target="_blank" rel="noopener">Voir sur GitHub</a></article>
     <article class="card"><div class="n">PROJET 03</div><h3>AI-Media-Detector</h3><p class="sub">Détecteur de photos et vidéos générées par IA</p>
-      <p>Application web qui fournit un score de probabilité, un verdict et une analyse image par image pour les vidéos. Photos : classification Hugging Face et métadonnées EXIF/XMP/C2PA. Vidéos : FFmpeg extrait des images classifiées puis agrégées.</p>
+      <p>Application web qui estime si une photo ou une vidéo est générée par IA, avec score, verdict et analyse image par image.</p>
       <div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">Hugging Face</span><span class="chip">FFmpeg</span></div><a class="gh" href="https://github.com/yassminawerghemmi/AI-Media-Detector" target="_blank" rel="noopener">Voir sur GitHub</a></article>
     <article class="card"><div class="n">PROJET 04</div><h3>plant-disease-detection</h3><p class="sub">Détection des maladies des plantes par IA</p>
-      <p>Détection des maladies des cultures à partir d’images de feuilles (ML.NET), avec base de maladies, historique des analyses, authentification par e-mail et rapports.</p>
+      <p>Détection des maladies des cultures à partir d’images de feuilles, avec historique des analyses et rapports.</p>
       <div class="chips"><span class="chip">ASP.NET Core MVC</span><span class="chip">ML.NET</span><span class="chip">Entity Framework Core</span><span class="chip">SQL Server</span><span class="chip">SendGrid</span></div><a class="gh" href="https://github.com/yassminawerghemmi/plant-disease-detection" target="_blank" rel="noopener">Voir sur GitHub</a></article>
     <article class="card"><div class="n">PROJET 05</div><h3>EDUVERSE</h3><p class="sub">Apprentissage interactif en 3D</p>
       <p>Plateforme d’apprentissage interactive en 3D avec un chatbot.</p>
       <div class="chips"><span class="chip">TypeScript</span><span class="chip">3D</span><span class="chip">Chatbot</span></div><a class="gh" href="https://github.com/yassminawerghemmi/EDUVERSE" target="_blank" rel="noopener">Voir sur GitHub</a></article>
     <article class="card"><div class="n">PROJET 06</div><h3>Soutenancia-Platform</h3><p class="sub">Gestion des soutenances académiques</p>
-      <p>Plateforme de gestion des soutenances académiques reposant sur une architecture SOA avec orchestrateur central.</p>
+      <p>Gestion des soutenances académiques en architecture SOA avec orchestrateur central.</p>
       <div class="chips"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">PostgreSQL</span><span class="chip">Architecture SOA</span></div><a class="gh" href="https://github.com/yassminawerghemmi/Soutenancia-Platform" target="_blank" rel="noopener">Voir sur GitHub</a></article>
+    <article class="card"><div class="n">PROJET 07</div>
+      <div class="thumb" role="img" aria-label="Schéma multi-agents : un superviseur coordonne les agents Analyseur, Docker, Tests, Sécurité et la base RAG">
+        <svg viewBox="0 0 320 130" xmlns="http://www.w3.org/2000/svg">
+          <g class="ln"><line x1="160" y1="65" x2="52" y2="28"/><line x1="160" y1="65" x2="52" y2="102"/><line x1="160" y1="65" x2="268" y2="28"/><line x1="160" y1="65" x2="268" y2="102"/><line x1="160" y1="65" x2="160" y2="14"/></g>
+          <rect class="sv" x="120" y="50" width="80" height="30" rx="8"/><text x="160" y="69">Superviseur</text>
+          <rect class="nd" x="12" y="14" width="80" height="26" rx="7"/><text x="52" y="31">Analyseur</text>
+          <rect class="nd" x="12" y="90" width="80" height="26" rx="7"/><text x="52" y="107">Docker</text>
+          <rect class="nd" x="228" y="14" width="80" height="26" rx="7"/><text x="268" y="31">Tests</text>
+          <rect class="nd" x="228" y="90" width="80" height="26" rx="7"/><text x="268" y="107">Sécurité</text>
+          <rect class="nd" x="125" y="2" width="70" height="20" rx="6"/><text x="160" y="16">RAG</text>
+        </svg>
+      </div>
+      <h3>Autonomous DevOps AI Platform</h3><p class="sub">Agentic AI · DevOps Automation · Multi-Agent Systems</p>
+      <p>Plateforme DevOps multi-agents qui analyse des projets, détecte les risques de sécurité, évalue les tests et génère des configurations Docker.</p>
+      <div class="chips"><span class="chip ai">IA agentique</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">RAG</span><span class="chip">ChromaDB</span><span class="chip">Groq / Ollama</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Docker</span></div><a class="gh" href="https://github.com/yassminawerghemmi/Autonomous-DevOps-AI-Platform" target="_blank" rel="noopener">Voir sur GitHub</a></article>
     </div>
 </section>
 
@@ -245,6 +274,7 @@ nav{background:rgba(253,251,255,.88)}
       <ul class="certs">
         <li>Fundamentals of Deep Learning (NVIDIA)</li>
         <li>Getting Started with AI on Jetson Nano (NVIDIA)</li>
+        <li>Retrieval Augmented Generation (RAG) with LangChain (DataCamp)</li>
         <li>AI Engineer for Developers Associate (DataCamp)</li>
         <li>Building Scalable Agentic Systems (DataCamp)</li>
         <li>AWS Cloud Practitioner (CLF-C02)</li>
